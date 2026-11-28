@@ -109,15 +109,6 @@ module.exports = {
       "api": "/spider/huangguo_drama/3",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "huangguo_ref",
-      "name": "🍊黄果·参考版",
-      "type": 3,
-      "api": "/spider/huangguo_ref/3",
-      "searchable": 1,
-      "quickSearch": 1,
       "filterable": 1
     },
     {
