@@ -112,6 +112,15 @@ module.exports = {
       "filterable": 0
     },
     {
+      "key": "huangguo_ref",
+      "name": "🍊黄果·参考版",
+      "type": 3,
+      "api": "/spider/huangguo_ref/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "lizhi_drama",
       "name": "🍒荔枝·短剧🔞",
       "type": 3,
