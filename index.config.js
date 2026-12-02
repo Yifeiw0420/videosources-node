@@ -164,6 +164,15 @@ module.exports = {
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "adult_video",
+      "name": "🔞成人影视合集",
+      "type": 3,
+      "api": "/spider/adult_video/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     }
   ]
 };
